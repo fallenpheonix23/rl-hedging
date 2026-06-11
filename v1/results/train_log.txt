@@ -1,0 +1,57 @@
+[eval @    50,000 steps] reward -776.437 ± 565.252 | pnl_var 1373.945 | cost  1.338 | hedge_err   5.660  <- new best, checkpoint saved
+[eval @   100,000 steps] reward -291.161 ± 211.581 | pnl_var  513.712 | cost  1.265 | hedge_err   0.847  <- new best, checkpoint saved
+[eval @   150,000 steps] reward -139.810 ± 114.965 | pnl_var  245.937 | cost  1.290 | hedge_err  -0.277  <- new best, checkpoint saved
+[eval @   200,000 steps] reward  -55.639 ± 49.498 | pnl_var   92.459 | cost  1.359 | hedge_err  -0.602  <- new best, checkpoint saved
+[eval @   250,000 steps] reward  -26.385 ± 24.317 | pnl_var   42.641 | cost  1.413 | hedge_err  -0.505  <- new best, checkpoint saved
+[eval @   300,000 steps] reward  -15.827 ± 15.083 | pnl_var   25.424 | cost  1.419 | hedge_err  -0.239  <- new best, checkpoint saved
+[eval @   350,000 steps] reward  -18.941 ± 17.035 | pnl_var   29.094 | cost  1.434 | hedge_err  -0.159
+[eval @   400,000 steps] reward   -9.394 ± 10.056 | pnl_var   14.612 | cost  1.387 | hedge_err  -0.018  <- new best, checkpoint saved
+[eval @   450,000 steps] reward  -14.513 ± 13.648 | pnl_var   22.749 | cost  1.383 | hedge_err   0.188
+[eval @   500,000 steps] reward   -7.664 ± 8.773 | pnl_var   12.139 | cost  1.358 | hedge_err   0.140  <- new best, checkpoint saved
+[eval @   550,000 steps] reward   -5.992 ± 7.813 | pnl_var    9.276 | cost  1.331 | hedge_err   0.153  <- new best, checkpoint saved
+[eval @   600,000 steps] reward   -5.409 ± 7.305 | pnl_var    8.194 | cost  1.336 | hedge_err   0.159  <- new best, checkpoint saved
+[eval @   650,000 steps] reward   -4.817 ± 7.615 | pnl_var    7.631 | cost  1.306 | hedge_err   0.174  <- new best, checkpoint saved
+[eval @   700,000 steps] reward   -4.595 ± 7.242 | pnl_var    6.867 | cost  1.303 | hedge_err   0.117  <- new best, checkpoint saved
+[eval @   750,000 steps] reward   -4.540 ± 7.064 | pnl_var    7.211 | cost  1.292 | hedge_err   0.191  <- new best, checkpoint saved
+[eval @   800,000 steps] reward   -4.803 ± 6.707 | pnl_var    7.372 | cost  1.295 | hedge_err   0.200
+[eval @   850,000 steps] reward   -4.593 ± 6.619 | pnl_var    6.849 | cost  1.287 | hedge_err   0.148
+[eval @   900,000 steps] reward   -4.788 ± 6.667 | pnl_var    6.903 | cost  1.296 | hedge_err   0.136
+[eval @   950,000 steps] reward   -5.078 ± 6.791 | pnl_var    7.376 | cost  1.303 | hedge_err   0.131
+[eval @ 1,000,000 steps] reward   -4.686 ± 6.810 | pnl_var    7.033 | cost  1.305 | hedge_err   0.136
+
+Training finished in 19.9 min; best checkpoint reward -4.540
+
+Evaluating best PPO checkpoint over 1000 episodes...
+Evaluating BS delta hedger over the same 1000 episodes...
+
+PPO (best checkpoint)
+----------------------------------------------------------
+  Total reward                          -5.0683 ± 6.4287
+  Total transaction cost ($)             1.2807 ± 0.4179
+  Total delta_pnl ($)                    0.0191 ± 2.6969
+  Terminal hedging error ($)             0.0191 ± 2.6969
+  Rebalance count (|a|>0.01)            27.5790 ± 7.8503
+  P&L variance ($^2)                     7.8002
+
+BS delta hedger
+----------------------------------------------------------
+  Total reward                          -4.8982 ± 6.1960
+  Total transaction cost ($)             1.2818 ± 0.4227
+  Total delta_pnl ($)                    0.0177 ± 2.6566
+  Terminal hedging error ($)             0.0177 ± 2.6566
+  Rebalance count (|a|>0.01)            27.0290 ± 8.0364
+  P&L variance ($^2)                     7.5209
+
+==============================================================================
+Metric                                           PPO              BS delta
+------------------------------------------------------------------------------
+Total reward                       -5.0683 ± 6.429       -4.8982 ± 6.196  
+Total transaction cost ($)          1.2807 ± 0.418        1.2818 ± 0.423  
+Total delta_pnl ($)                 0.0191 ± 2.697        0.0177 ± 2.657  
+Terminal hedging error ($)          0.0191 ± 2.697        0.0177 ± 2.657  
+Rebalance count                    27.5790 ± 7.850       27.0290 ± 8.036  
+P&L variance ($^2)                  7.8002               7.5209
+==============================================================================
+
+WARNING: PPO did not outperform BS baseline on P&L variance. Do not interpret this as a passing result.
+Final evaluation saved to results/final_eval.json

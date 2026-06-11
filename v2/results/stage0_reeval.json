@@ -1,0 +1,35 @@
+{
+  "seed0": 200000,
+  "ppo": {
+    "total_reward_mean": -5.518245288062691,
+    "total_reward_std": 7.634199667173954,
+    "total_cost_mean": 1.3345286275691697,
+    "total_cost_std": 0.43830686536385566,
+    "total_delta_pnl_mean": -0.044758343600157034,
+    "total_delta_pnl_std": 2.8700922303709517,
+    "terminal_hedging_error_mean": -0.044758343600157034,
+    "terminal_hedging_error_std": 2.8700922303709517,
+    "rebalance_count_mean": 27.717,
+    "rebalance_count_std": 7.8999310756486985,
+    "pnl_variance": 8.841198972051064
+  },
+  "bs": {
+    "total_reward_mean": -5.387686484302716,
+    "total_reward_std": 7.520921301920641,
+    "total_cost_mean": 1.3365146647854484,
+    "total_cost_std": 0.44361407988347074,
+    "total_delta_pnl_mean": -0.0521927105246158,
+    "total_delta_pnl_std": 2.7943066238972243,
+    "terminal_hedging_error_mean": -0.0521927105246158,
+    "terminal_hedging_error_std": 2.7943066238972243,
+    "rebalance_count_mean": 27.132,
+    "rebalance_count_std": 8.097072063406625,
+    "pnl_variance": 8.382365665710918
+  },
+  "gap_pct": 5.473792538269472,
+  "gap_ci95": [
+    0.241589613319768,
+    0.6882930667396149
+  ],
+  "verdict": "PPO is statistically slightly WORSE than BS delta; it matched but did not exactly reach the analytic optimum."
+}

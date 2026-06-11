@@ -1,0 +1,278 @@
+
+======================================================================
+Training PPO at cost_bps=5
+======================================================================
+  [   50,000] reward  -776.437 | pnl_var  1373.945 | cost   1.338| reb  31.8 *best
+  [  100,000] reward  -291.161 | pnl_var   513.712 | cost   1.265| reb  29.7 *best
+  [  150,000] reward  -139.810 | pnl_var   245.937 | cost   1.290| reb  29.2 *best
+  [  200,000] reward   -55.639 | pnl_var    92.459 | cost   1.359| reb  28.9 *best
+  [  250,000] reward   -26.385 | pnl_var    42.641 | cost   1.413| reb  29.2 *best
+  [  300,000] reward   -15.827 | pnl_var    25.424 | cost   1.419| reb  29.2 *best
+  [  350,000] reward   -18.941 | pnl_var    29.094 | cost   1.434| reb  29.3
+  [  400,000] reward    -9.394 | pnl_var    14.612 | cost   1.387| reb  29.1 *best
+  [  450,000] reward   -14.513 | pnl_var    22.749 | cost   1.383| reb  29.1
+  [  500,000] reward    -7.664 | pnl_var    12.139 | cost   1.358| reb  29.0 *best
+  [  550,000] reward    -5.992 | pnl_var     9.276 | cost   1.331| reb  28.9 *best
+  [  600,000] reward    -5.409 | pnl_var     8.194 | cost   1.336| reb  28.8 *best
+  [  650,000] reward    -4.817 | pnl_var     7.631 | cost   1.306| reb  28.6 *best
+  [  700,000] reward    -4.595 | pnl_var     6.867 | cost   1.303| reb  28.7 *best
+  [  750,000] reward    -4.540 | pnl_var     7.211 | cost   1.292| reb  28.6 *best
+  [  800,000] reward    -4.803 | pnl_var     7.372 | cost   1.295| reb  28.6
+  [  850,000] reward    -4.593 | pnl_var     6.849 | cost   1.287| reb  28.6
+  [  900,000] reward    -4.788 | pnl_var     6.903 | cost   1.296| reb  28.7
+  [  950,000] reward    -5.078 | pnl_var     7.376 | cost   1.303| reb  28.7
+  [1,000,000] reward    -4.686 | pnl_var     7.033 | cost   1.305| reb  28.8
+  plateau check: last4 -4.786 vs prev4 -4.689 (improvement -0.098) -> plateaued
+  done in 8.3 min; best ckpt reward -4.540; extended=False
+
+cost_bps=5 (tuned band h=0.0) — 1000 shared held-out episodes
+metric                                 PPO   naive delta    tuned band
+----------------------------------------------------------------------
+total reward                       -5.3125       -5.1781       -5.1781
+total cost ($)                      1.3170        1.3185        1.3185
+P&L variance ($^2)                  8.7250        8.5002        8.5002
+hedging error mean ($)              0.1468        0.1467        0.1467
+hedging error std ($)               2.8791        2.8423        2.8423
+rebalance count                    27.7830       27.3160       27.3160
+PPO DOES NOT BEAT the tuned-band baseline on P&L variance at cost_bps=5 (8.725 vs 8.500)
+
+======================================================================
+Training PPO at cost_bps=25
+======================================================================
+  [   50,000] reward  -789.094 | pnl_var  1370.582 | cost   6.695| reb  31.8 *best
+  [  100,000] reward  -343.572 | pnl_var   598.864 | cost   6.387| reb  29.8 *best
+  [  150,000] reward  -158.879 | pnl_var   269.220 | cost   6.451| reb  29.4 *best
+  [  200,000] reward   -74.599 | pnl_var   116.647 | cost   6.854| reb  28.9 *best
+  [  250,000] reward   -41.152 | pnl_var    65.669 | cost   7.114| reb  29.2 *best
+  [  300,000] reward   -25.273 | pnl_var    40.271 | cost   7.077| reb  29.2 *best
+  [  350,000] reward   -25.290 | pnl_var    36.072 | cost   7.062| reb  29.2
+  [  400,000] reward   -15.711 | pnl_var    24.381 | cost   6.813| reb  29.0 *best
+  [  450,000] reward   -19.840 | pnl_var    25.047 | cost   6.792| reb  29.0
+  [  500,000] reward   -14.082 | pnl_var    19.093 | cost   6.647| reb  28.9 *best
+  [  550,000] reward   -11.739 | pnl_var    15.671 | cost   6.514| reb  28.8 *best
+  [  600,000] reward   -11.467 | pnl_var    14.594 | cost   6.545| reb  28.9 *best
+  [  650,000] reward   -10.315 | pnl_var    15.240 | cost   6.399| reb  28.6 *best
+  [  700,000] reward   -10.259 | pnl_var    13.784 | cost   6.404| reb  28.6 *best
+  [  750,000] reward    -9.839 | pnl_var    13.484 | cost   6.317| reb  28.5 *best
+  [  800,000] reward   -10.052 | pnl_var    12.293 | cost   6.310| reb  28.5
+  [  850,000] reward    -9.747 | pnl_var    12.566 | cost   6.244| reb  28.5 *best
+  [  900,000] reward    -9.861 | pnl_var    12.237 | cost   6.270| reb  28.5
+  [  950,000] reward   -10.186 | pnl_var    12.057 | cost   6.298| reb  28.6
+  [1,000,000] reward    -9.796 | pnl_var    12.363 | cost   6.300| reb  28.4
+  plateau check: last4 -9.898 vs prev4 -10.116 (improvement +0.218) -> still improving
+  NOTE: cost_bps=25 not plateaued at 1M steps -> extending to 2,000,000 steps (lr schedule runs a second decay leg)
+  [1,050,000] reward    -9.940 | pnl_var    12.704 | cost   6.301| reb  28.5
+  [1,100,000] reward   -10.465 | pnl_var    12.962 | cost   6.362| reb  28.6
+  [1,150,000] reward   -10.020 | pnl_var    12.211 | cost   6.276| reb  28.5
+  [1,200,000] reward    -9.815 | pnl_var    12.237 | cost   6.213| reb  28.4
+  [1,250,000] reward    -9.955 | pnl_var    11.919 | cost   6.255| reb  28.5
+  [1,300,000] reward    -9.945 | pnl_var    11.918 | cost   6.290| reb  28.5
+  [1,350,000] reward   -10.237 | pnl_var    12.173 | cost   6.344| reb  28.6
+  [1,400,000] reward   -10.070 | pnl_var    12.131 | cost   6.294| reb  28.5
+  [1,450,000] reward    -9.881 | pnl_var    12.072 | cost   6.295| reb  28.6
+  [1,500,000] reward    -9.885 | pnl_var    11.747 | cost   6.302| reb  28.6
+  [1,550,000] reward   -10.159 | pnl_var    11.850 | cost   6.344| reb  28.5
+  [1,600,000] reward   -10.737 | pnl_var    11.943 | cost   6.380| reb  28.6
+  [1,650,000] reward   -10.240 | pnl_var    11.951 | cost   6.329| reb  28.6
+  [1,700,000] reward   -10.020 | pnl_var    12.271 | cost   6.309| reb  28.6
+  [1,750,000] reward    -9.938 | pnl_var    12.334 | cost   6.292| reb  28.6
+  [1,800,000] reward    -9.837 | pnl_var    12.018 | cost   6.283| reb  28.5
+  [1,850,000] reward    -9.967 | pnl_var    11.887 | cost   6.307| reb  28.6
+  [1,900,000] reward    -9.925 | pnl_var    11.798 | cost   6.285| reb  28.6
+  [1,950,000] reward    -9.910 | pnl_var    11.919 | cost   6.277| reb  28.5
+  [2,000,000] reward   -10.004 | pnl_var    12.228 | cost   6.310| reb  28.6
+  done in 16.9 min; best ckpt reward -9.747; extended=True
+
+cost_bps=25 (tuned band h=0.0) — 1000 shared held-out episodes
+metric                                 PPO   naive delta    tuned band
+----------------------------------------------------------------------
+total reward                      -10.4639      -10.4522      -10.4522
+total cost ($)                      6.3600        6.5926        6.5926
+P&L variance ($^2)                 14.1202       13.9489       13.9489
+hedging error mean ($)              0.1727        0.1467        0.1467
+hedging error std ($)               2.9277        2.8423        2.8423
+rebalance count                    27.7700       27.3160       27.3160
+PPO DOES NOT BEAT the tuned-band baseline on P&L variance at cost_bps=25 (14.120 vs 13.949)
+
+======================================================================
+Training PPO at cost_bps=50
+======================================================================
+  [   50,000] reward  -804.207 | pnl_var  1365.854 | cost  13.407| reb  31.8 *best
+  [  100,000] reward  -500.229 | pnl_var   853.049 | cost  12.855| reb  30.4 *best
+  [  150,000] reward  -321.844 | pnl_var   529.326 | cost  12.590| reb  29.9 *best
+  [  200,000] reward  -191.631 | pnl_var   312.875 | cost  12.781| reb  29.8 *best
+  [  250,000] reward  -102.773 | pnl_var   172.001 | cost  13.603| reb  29.1 *best
+  [  300,000] reward   -71.055 | pnl_var   122.591 | cost  14.398| reb  29.1 *best
+  [  350,000] reward   -60.523 | pnl_var   105.434 | cost  14.748| reb  29.3 *best
+  [  400,000] reward   -52.947 | pnl_var    88.986 | cost  14.665| reb  29.3 *best
+  [  450,000] reward   -49.554 | pnl_var    74.624 | cost  14.379| reb  29.3 *best
+  [  500,000] reward   -38.276 | pnl_var    63.639 | cost  14.082| reb  29.2 *best
+  [  550,000] reward   -27.825 | pnl_var    49.151 | cost  13.650| reb  29.1 *best
+  [  600,000] reward   -25.217 | pnl_var    43.094 | cost  13.541| reb  29.1 *best
+  [  650,000] reward   -19.422 | pnl_var    42.747 | cost  13.064| reb  28.8 *best
+  [  700,000] reward   -19.856 | pnl_var    38.234 | cost  13.054| reb  28.8
+  [  750,000] reward   -17.776 | pnl_var    35.015 | cost  12.728| reb  28.6 *best
+  [  800,000] reward   -17.426 | pnl_var    29.104 | cost  12.559| reb  28.5 *best
+  [  850,000] reward   -16.605 | pnl_var    30.087 | cost  12.356| reb  28.5 *best
+  [  900,000] reward   -16.522 | pnl_var    29.337 | cost  12.344| reb  28.5 *best
+  [  950,000] reward   -16.754 | pnl_var    27.847 | cost  12.349| reb  28.5
+  [1,000,000] reward   -16.047 | pnl_var    29.287 | cost  12.287| reb  28.4 *best
+  plateau check: last4 -16.482 vs prev4 -18.620 (improvement +2.138) -> still improving
+  NOTE: cost_bps=50 not plateaued at 1M steps -> extending to 2,000,000 steps (lr schedule runs a second decay leg)
+  [1,050,000] reward   -16.385 | pnl_var    31.740 | cost  12.261| reb  28.5
+  [1,100,000] reward   -16.585 | pnl_var    28.637 | cost  12.348| reb  28.6
+  [1,150,000] reward   -16.252 | pnl_var    27.382 | cost  12.195| reb  28.3
+  [1,200,000] reward   -16.065 | pnl_var    26.596 | cost  12.063| reb  28.2
+  [1,250,000] reward   -16.178 | pnl_var    25.399 | cost  12.162| reb  28.3
+  [1,300,000] reward   -15.981 | pnl_var    27.210 | cost  12.177| reb  28.4 *best
+  [1,350,000] reward   -16.078 | pnl_var    26.838 | cost  12.219| reb  28.4
+  [1,400,000] reward   -16.037 | pnl_var    28.148 | cost  12.154| reb  28.4
+  [1,450,000] reward   -15.962 | pnl_var    28.886 | cost  12.175| reb  28.4 *best
+  [1,500,000] reward   -15.948 | pnl_var    27.435 | cost  12.136| reb  28.4 *best
+  [1,550,000] reward   -16.277 | pnl_var    27.948 | cost  12.230| reb  28.4
+  [1,600,000] reward   -16.995 | pnl_var    26.431 | cost  12.295| reb  28.4
+  [1,650,000] reward   -16.453 | pnl_var    26.847 | cost  12.157| reb  28.3
+  [1,700,000] reward   -16.264 | pnl_var    26.706 | cost  12.099| reb  28.3
+  [1,750,000] reward   -16.205 | pnl_var    27.111 | cost  12.067| reb  28.2
+  [1,800,000] reward   -16.030 | pnl_var    26.260 | cost  12.039| reb  28.3
+  [1,850,000] reward   -16.022 | pnl_var    25.832 | cost  12.043| reb  28.2
+  [1,900,000] reward   -15.901 | pnl_var    26.205 | cost  11.964| reb  28.1 *best
+  [1,950,000] reward   -15.874 | pnl_var    26.248 | cost  11.936| reb  28.1 *best
+  [2,000,000] reward   -15.976 | pnl_var    26.247 | cost  12.002| reb  28.1
+  done in 17.5 min; best ckpt reward -15.874; extended=True
+
+cost_bps=50 (tuned band h=0.1) — 1000 shared held-out episodes
+metric                                 PPO   naive delta    tuned band
+----------------------------------------------------------------------
+total reward                      -16.6477      -17.0449      -16.4147
+total cost ($)                     12.1289       13.1853       11.8375
+P&L variance ($^2)                 26.2154       29.2247       31.2706
+hedging error mean ($)              0.1543        0.1467        0.1549
+hedging error std ($)               3.0814        2.8423        3.1086
+rebalance count                    27.5340       27.3160       11.9070
+PPO BEATS the tuned-band baseline on P&L variance at cost_bps=50 (26.215 vs 31.271)
+
+======================================================================
+Training PPO at cost_bps=100
+======================================================================
+  [   50,000] reward  -830.175 | pnl_var  1352.220 | cost  26.866| reb  31.9 *best
+  [  100,000] reward  -398.237 | pnl_var   604.716 | cost  25.662| reb  30.1 *best
+  [  150,000] reward  -223.104 | pnl_var   371.651 | cost  25.720| reb  29.9 *best
+  [  200,000] reward  -132.860 | pnl_var   264.166 | cost  27.177| reb  29.1 *best
+  [  250,000] reward   -86.146 | pnl_var   222.305 | cost  28.304| reb  29.0 *best
+  [  300,000] reward   -61.523 | pnl_var   187.330 | cost  27.895| reb  29.0 *best
+  [  350,000] reward   -55.818 | pnl_var   159.156 | cost  27.545| reb  28.9 *best
+  [  400,000] reward   -51.716 | pnl_var   146.962 | cost  27.285| reb  28.9 *best
+  [  450,000] reward   -56.836 | pnl_var   130.304 | cost  27.148| reb  28.9
+  [  500,000] reward   -45.130 | pnl_var   121.529 | cost  26.482| reb  28.7 *best
+  [  550,000] reward   -37.313 | pnl_var   110.352 | cost  25.780| reb  28.6 *best
+  [  600,000] reward   -38.895 | pnl_var    99.238 | cost  25.867| reb  28.6
+  [  650,000] reward   -34.267 | pnl_var   103.017 | cost  25.325| reb  28.5 *best
+  [  700,000] reward   -36.660 | pnl_var    98.964 | cost  25.563| reb  28.5
+  [  750,000] reward   -34.141 | pnl_var    93.534 | cost  25.106| reb  28.5 *best
+  [  800,000] reward   -32.552 | pnl_var    84.810 | cost  24.723| reb  28.4 *best
+  [  850,000] reward   -32.688 | pnl_var    83.931 | cost  24.681| reb  28.3
+  [  900,000] reward   -31.873 | pnl_var    82.494 | cost  24.496| reb  28.3 *best
+  [  950,000] reward   -31.595 | pnl_var    82.283 | cost  24.395| reb  28.3 *best
+  [1,000,000] reward   -29.159 | pnl_var    87.298 | cost  24.092| reb  28.3 *best
+  plateau check: last4 -31.329 vs prev4 -34.405 (improvement +3.076) -> still improving
+  NOTE: cost_bps=100 not plateaued at 1M steps -> extending to 2,000,000 steps (lr schedule runs a second decay leg)
+  [1,050,000] reward   -29.568 | pnl_var    89.391 | cost  24.183| reb  28.3
+  [1,100,000] reward   -30.737 | pnl_var    85.368 | cost  24.363| reb  28.2
+  [1,150,000] reward   -30.191 | pnl_var    85.689 | cost  24.066| reb  28.1
+  [1,200,000] reward   -28.898 | pnl_var    88.385 | cost  23.699| reb  28.1 *best
+  [1,250,000] reward   -29.045 | pnl_var    85.326 | cost  23.852| reb  28.1
+  [1,300,000] reward   -28.513 | pnl_var    89.508 | cost  23.696| reb  28.1 *best
+  [1,350,000] reward   -28.670 | pnl_var    91.417 | cost  23.801| reb  28.2
+  [1,400,000] reward   -28.327 | pnl_var    94.454 | cost  23.527| reb  28.1 *best
+  [1,450,000] reward   -28.272 | pnl_var    98.972 | cost  23.375| reb  28.1 *best
+  [1,500,000] reward   -28.391 | pnl_var    99.011 | cost  23.113| reb  28.1
+  [1,550,000] reward   -28.629 | pnl_var   100.678 | cost  23.045| reb  28.1
+  [1,600,000] reward   -28.520 | pnl_var    93.878 | cost  23.232| reb  28.1
+  [1,650,000] reward   -28.318 | pnl_var    92.743 | cost  22.944| reb  28.1
+  [1,700,000] reward   -28.239 | pnl_var    92.909 | cost  22.822| reb  28.0 *best
+  [1,750,000] reward   -28.345 | pnl_var    94.873 | cost  22.825| reb  28.1
+  [1,800,000] reward   -28.129 | pnl_var    92.294 | cost  22.760| reb  28.0 *best
+  [1,850,000] reward   -28.001 | pnl_var    91.608 | cost  22.666| reb  28.0 *best
+  [1,900,000] reward   -28.001 | pnl_var    90.793 | cost  22.500| reb  27.9 *best
+  [1,950,000] reward   -27.996 | pnl_var    91.176 | cost  22.467| reb  27.9 *best
+  [2,000,000] reward   -27.835 | pnl_var    89.213 | cost  22.569| reb  28.0 *best
+  done in 19.9 min; best ckpt reward -27.835; extended=True
+
+cost_bps=100 (tuned band h=0.15) — 1000 shared held-out episodes
+metric                                 PPO   naive delta    tuned band
+----------------------------------------------------------------------
+total reward                      -28.4402      -30.2301      -27.6936
+total cost ($)                     22.8991       26.3706       22.1855
+P&L variance ($^2)                 82.2433       87.9931       85.2841
+hedging error mean ($)              0.1241        0.1467        0.2135
+hedging error std ($)               3.4083        2.8423        3.3861
+rebalance count                    27.3480       27.3160        8.2450
+PPO BEATS the tuned-band baseline on P&L variance at cost_bps=100 (82.243 vs 85.284)
+
+======================================================================
+Training PPO at cost_bps=200
+======================================================================
+  [   50,000] reward  -883.104 | pnl_var  1339.843 | cost  53.955| reb  32.0 *best
+  [  100,000] reward  -490.066 | pnl_var   775.956 | cost  50.837| reb  30.1 *best
+  [  150,000] reward  -274.506 | pnl_var   546.878 | cost  51.847| reb  30.1 *best
+  [  200,000] reward  -180.522 | pnl_var   611.020 | cost  54.311| reb  29.9 *best
+  [  250,000] reward  -135.287 | pnl_var   595.371 | cost  55.505| reb  29.0 *best
+  [  300,000] reward   -98.906 | pnl_var   561.883 | cost  53.866| reb  29.0 *best
+  [  350,000] reward   -88.193 | pnl_var   493.444 | cost  52.819| reb  28.9 *best
+  [  400,000] reward   -73.925 | pnl_var   471.300 | cost  51.156| reb  28.7 *best
+  [  450,000] reward   -78.390 | pnl_var   431.514 | cost  51.025| reb  28.6
+  [  500,000] reward   -71.686 | pnl_var   414.369 | cost  50.344| reb  28.6 *best
+  [  550,000] reward   -66.648 | pnl_var   385.165 | cost  49.727| reb  28.6 *best
+  [  600,000] reward   -70.806 | pnl_var   363.975 | cost  50.227| reb  28.6
+  [  650,000] reward   -64.028 | pnl_var   382.779 | cost  49.097| reb  28.5 *best
+  [  700,000] reward   -63.866 | pnl_var   371.178 | cost  49.112| reb  28.5 *best
+  [  750,000] reward   -62.984 | pnl_var   351.340 | cost  48.730| reb  28.5 *best
+  [  800,000] reward   -61.347 | pnl_var   331.810 | cost  48.377| reb  28.4 *best
+  [  850,000] reward   -60.888 | pnl_var   327.518 | cost  48.158| reb  28.4 *best
+  [  900,000] reward   -60.544 | pnl_var   323.055 | cost  47.952| reb  28.4 *best
+  [  950,000] reward   -59.900 | pnl_var   316.098 | cost  47.744| reb  28.4 *best
+  [1,000,000] reward   -55.733 | pnl_var   322.315 | cost  47.045| reb  28.3 *best
+  plateau check: last4 -59.266 vs prev4 -63.056 (improvement +3.790) -> still improving
+  NOTE: cost_bps=200 not plateaued at 1M steps -> extending to 2,000,000 steps (lr schedule runs a second decay leg)
+  [1,050,000] reward   -56.645 | pnl_var   321.943 | cost  47.187| reb  28.4
+  [1,100,000] reward   -59.732 | pnl_var   302.121 | cost  47.689| reb  28.3
+  [1,150,000] reward   -60.754 | pnl_var   296.770 | cost  47.513| reb  28.3
+  [1,200,000] reward   -56.275 | pnl_var   300.991 | cost  46.527| reb  28.2
+  [1,250,000] reward   -55.439 | pnl_var   295.628 | cost  46.476| reb  28.2 *best
+  [1,300,000] reward   -53.347 | pnl_var   302.218 | cost  45.841| reb  28.1 *best
+  [1,350,000] reward   -53.285 | pnl_var   309.221 | cost  45.929| reb  28.1 *best
+  [1,400,000] reward   -52.837 | pnl_var   323.000 | cost  45.539| reb  28.1 *best
+  [1,450,000] reward   -52.880 | pnl_var   328.702 | cost  45.539| reb  28.1
+  [1,500,000] reward   -52.060 | pnl_var   327.587 | cost  44.932| reb  28.0 *best
+  [1,550,000] reward   -52.043 | pnl_var   331.693 | cost  44.574| reb  28.0 *best
+  [1,600,000] reward   -52.532 | pnl_var   311.999 | cost  45.076| reb  28.1
+  [1,650,000] reward   -51.979 | pnl_var   305.999 | cost  44.600| reb  28.0 *best
+  [1,700,000] reward   -51.802 | pnl_var   303.874 | cost  44.453| reb  28.0 *best
+  [1,750,000] reward   -51.744 | pnl_var   304.152 | cost  44.336| reb  28.0 *best
+  [1,800,000] reward   -51.310 | pnl_var   296.985 | cost  44.212| reb  28.0 *best
+  [1,850,000] reward   -51.115 | pnl_var   294.939 | cost  44.013| reb  28.0 *best
+  [1,900,000] reward   -50.813 | pnl_var   291.742 | cost  43.617| reb  27.9 *best
+  [1,950,000] reward   -50.765 | pnl_var   297.385 | cost  43.503| reb  27.9 *best
+  [2,000,000] reward   -50.704 | pnl_var   289.842 | cost  43.730| reb  28.0 *best
+  done in 16.8 min; best ckpt reward -50.704; extended=True
+
+cost_bps=200 (tuned band h=0.4) — 1000 shared held-out episodes
+metric                                 PPO   naive delta    tuned band
+----------------------------------------------------------------------
+total reward                      -52.2187      -56.6007      -53.3254
+total cost ($)                     44.4893       52.7411       36.9120
+P&L variance ($^2)                267.2272      318.3965      276.2410
+hedging error mean ($)              0.1397        0.1467       -0.1167
+hedging error std ($)               3.9047        2.8423        5.8348
+rebalance count                    27.2650       27.3160        2.8680
+PPO BEATS the tuned-band baseline on P&L variance at cost_bps=200 (267.227 vs 276.241)
+
+======================================================================
+SWEEP SUMMARY — does PPO beat the tuned band on P&L variance?
+  cost_bps=  5: PPO     8.725 vs band     8.500 -> NO
+  cost_bps= 25: PPO    14.120 vs band    13.949 -> NO
+  cost_bps= 50: PPO    26.215 vs band    31.271 -> YES
+  cost_bps=100: PPO    82.243 vs band    85.284 -> YES
+  cost_bps=200: PPO   267.227 vs band   276.241 -> YES
+Sweep complete; results in results/sweep_eval.json
